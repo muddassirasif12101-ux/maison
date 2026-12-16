@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Maison – Men’s & Women’s Fashion</title>
+  <meta name="claude:search" content="Maison is a clothing store for men and women with casual, western and festive collections plus shalwar kameez, prince coats, 3-piece coats, and fragrances. Browse, filter, wishlist, add to bag, check out with cash on delivery, track orders, and manage the shop from an admin panel. Works like a fashion e-commerce site demo.">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bar">Free delivery over Rs 5,000 · Use WELCOME10 for 10% off your first order · New arrivals every week</div>
+  <header>
+    <div class="hrow">
+      <div class="logo" onclick="go('home')" style="display:flex;align-items:center;cursor:pointer;flex-shrink:0">
+        <img src="images/maison.png" alt="Maison" class="brand-logo-img" style="display:block;height:40px;width:auto;max-width:160px;object-fit:contain" onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='images/maison.jpg';}else{this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='inline-block';}">
+        <span style="display:none;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;letter-spacing:.04em">Maison</span>
+      </div>
+      <nav>
+        <a onclick="go('home')">Home</a>
+        <a onclick="shop('men')">Men</a>
+        <a onclick="shop('women')">Women</a>
+        <a onclick="shop('','','new')">New Arrivals</a>
+        <a onclick="shop('','','best')">Best Sellers</a>
+        <a onclick="shop('','','sale')">Sale</a>
+        <a onclick="go('page',{pg:'contact'})">Contact Us</a>
+      </nav>
+      <div class="sw">
+        <input id="q" placeholder="Search products" aria-label="Search products" oninput="sug(this.value)" onkeydown="if(event.key=='Enter')doSearch(this.value)" autocomplete="off">
+        <div id="sug"></div>
+      </div>
+      <div class="ic">
+        <a onclick="go('account')" id="hu">Account</a>
+        <a onclick="go('account',{tab:'wish'})">Wishlist <span id="hw">0</span></a>
+        <a onclick="go('cart')">Bag <span id="hc">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    <div class="in">
+      <div>
+        <div class="logo">
+          <img src="images/maison.png" alt="Maison" class="brand-logo-img" style="display:block;height:44px;width:auto;max-width:160px;object-fit:contain" onerror="if(!this.dataset.triedJpg){this.dataset.triedJpg='1';this.src='images/maison.jpg';}else{this.style.display='none';if(this.nextElementSibling)this.nextElementSibling.style.display='inline-block';}">
+          <span style="display:none;font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:#ffffff">Maison</span>
+        </div>
+        <p>Considered clothing for men and women, from everyday cotton to festive embroidery.</p>
+      </div>
+      <div>
+        <b>Shop</b>
+        <a onclick="shop('women')">Women</a>
+        <a onclick="shop('men')">Men</a>
+        <a onclick="shop('','','sale')">Sale</a>
+      </div>
+      <div>
+        <b>Help</b>
+        <a onclick="go('page',{pg:'faq'})">FAQ</a>
+        <a onclick="go('page',{pg:'shipping'})">Shipping policy</a>
+        <a onclick="go('page',{pg:'returns'})">Return & exchange</a>
+        <a onclick="go('page',{pg:'contact'})">Contact</a>
+      </div>
+      <div>
+        <b>Company</b>
+        <a onclick="go('page',{pg:'about'})">About us</a>
+        <a onclick="go('page',{pg:'privacy'})">Privacy policy</a>
+        <a onclick="go('page',{pg:'terms'})">Terms and conditions</a>
+        <a onclick="go('admin')">Admin</a>
+      </div>
+      <div>
+        <b>Follow</b>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <p class="mut">hello@maison.example</p>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/+923318985655" target="_blank" rel="noopener">WhatsApp us</a>
+  <div id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
